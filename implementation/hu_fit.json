@@ -1,0 +1,39 @@
+{
+  "survival_fit": {
+    "ery.survival_arc_weight": 0.7198986183669134,
+    "ery.survival_scale": 1.0820595492134948
+  },
+  "parameters": {
+    "ery.hu_induction": 6.057996027487844,
+    "paule.mcv_beta": 0.14740515889537195,
+    "ery.supp_hu": 0.8673634503296983
+  },
+  "population": 600,
+  "seed": 4201,
+  "optimizer_success": true,
+  "optimizer_evaluations": 6,
+  "residual_scales": {
+    "hbf": 1.0,
+    "hb": 0.5,
+    "mcv": 3.0
+  },
+  "bounds": {
+    "ery.hu_induction": [
+      0.0,
+      12.0
+    ],
+    "paule.mcv_beta": [
+      0.01,
+      0.35
+    ],
+    "ery.supp_hu": [
+      0.5,
+      1.0
+    ]
+  },
+  "at_bound": {
+    "ery.hu_induction": false,
+    "paule.mcv_beta": false,
+    "ery.supp_hu": false
+  }
+}

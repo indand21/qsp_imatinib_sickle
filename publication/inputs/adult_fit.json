@@ -1,0 +1,39 @@
+{
+  "parameters": {
+    "paule.mcv_beta": 0.04168262436686064,
+    "paule.mcv_gamma": 0.9783649961378428
+  },
+  "method": "nested bracketing, two aggregate medians",
+  "virtual_profiles_per_cohort": 600,
+  "seeds": [
+    4201,
+    5101
+  ],
+  "residuals_fL": [
+    -1.9895196601282805e-13,
+    8.526512829121202e-14
+  ],
+  "log_parameter_jacobian": [
+    [
+      47.22945761415075,
+      94.19461427100372
+    ],
+    [
+      13.732357410844996,
+      15.503052843968133
+    ]
+  ],
+  "log_scale_condition_number": 20.49618710385035,
+  "limits": {
+    "paule.mcv_beta": [
+      0.0001,
+      0.45
+    ],
+    "paule.mcv_gamma": [
+      0.05,
+      2.5
+    ]
+  },
+  "residual_degrees_of_freedom": 0,
+  "uncertainty": "Sensitivity scenarios only. No visit-level likelihood or parameter SE."
+}

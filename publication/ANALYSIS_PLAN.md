@@ -1,0 +1,29 @@
+# Locked computational analysis for a methods manuscript
+
+Version 1, 29 December 2026 UTC. This local amendment follows exploratory results in [the earlier report](../implementation/REPORT.md) and precedes the publication simulations. It is separate from the [original frozen plan](../MODEL_ANALYSIS_PLAN.md). The main scientific question is which assumptions make changes in medically attended crises diverge from changes in underlying episodes and blood counts. The analysis informs measurement priorities only. The earlier suitability criteria for human testing still apply and a failure or unavailable check cannot be offset by simulation precision.
+
+## Fixed reference analysis
+
+Use the prior adult turnover fit, marked events, time-varying parent imatinib, individual reticulocyte residence and HU titration for the historical comparison. The reference changes for this round are the cell-count conversion and a two-exposure fit of MCV inhibition to Paule at week 26 and Tayo at week 24. The remaining HU effects and baseline survival fit stay fixed. Tayo is now a development cohort. No new validation data or MSH outcomes enter these fits. No lag is added to the production flux by default. The release lag and elasticity of reticulocyte residence are separate structural tests. The cell volume of newly released cells is approximated by circulating MCV. See [evaluation criteria](EVALUATION_PLAN.md).
+
+The main comparison is the combined mechanism, simulated imatinib 100 mg twice daily plus background HU versus background HU alone. Use the proposal's target population, assigned-arm follow-up, HU monitoring and interruption policy for 364 days. Retain early withdrawal and competing death. Compare total attended events per observed person-year, the ratio of rates, the rate of latent episodes and the Aalen–Johansen risk difference for an incident scheduled hematologic signal among those free of signals at baseline. Preserve the joint threshold of rate ratio ≤0.75 and excess signal ≤5 percentage points. Calculate the joint fraction of simulation draws, not a posterior probability of clinical benefit. Report alternate efficacy thresholds 0.65, 0.75, 0.85 crossed with 2, 5, 10 percentage points. Do not average across mechanism scenarios.
+
+## Precision and replication
+
+Draw independently with replacement from the stored joint calibration rows, sample the stated uncertainty distributions and regenerate 2,000 adults per parameter draw. Use separate seeds starting at 31000000 and 41000000 with 1,200 draws each. Pool only these two independent primary sets. Use common individuals and randomness within a pair. Display the median and 2.5th and 97.5th percentiles of draw outcomes. Report bootstrap standard errors for medians (2,000 draw resamples), mean standard errors and exact binomial intervals for joint success. The simulation error is conditional on the saved calibration distribution and assumed sampling laws. Repeat the inner cohort and event process three more times at each of the first 100 parameter draws per seed to estimate finite-population and event variance. Estimate between-parameter variance as variance of cluster means minus within-cluster variance divided by four, truncated at zero. Report repeat classification disagreement.
+
+For the pooled primary estimates require bootstrap median standard errors <0.02 for RR and <0.5 percentage points for risk difference, and 95% exact joint-fraction interval width ≤2 percentage points. Also check the original mean standard-error limits. If any pooled precision target fails, run another 1,200 draws per seed at indices 1200 through 2399 and retain both stages. Report any remaining shortfalls. Display the two seed results separately. Do not stop based on effect direction, magnitude or clinical favorability. Check endpoint reconstruction independently in base R. Compare blood counts and rates with half-size numerical steps. These operating criteria do not provide statistical evidence for the clinical hypotheses.
+
+## Paired structural sensitivity
+
+Use the first 100 draws from each seed (200 matched pairs per contrast) for the comparisons specified below. Report paired changes with uncertainty. For rare joint outcomes retain counts and interval widths. This subset is for mechanism differences, not definitive schedule ranking.
+
+| Domain | Changes to examine individually |
+|---|---|
+| Mechanism | No direct effect, biomarker response only, care seeking only, vascular only, stronger care shift of 0.70 on log odds, zero membrane activity, strong membrane activity (Emax 0.95, EC50 0.5 µmol/L) |
+| Marrow | Zero or doubled imatinib suppression slopes, extra 15% independent visit variation in observed neutrophils, platelets and reticulocytes |
+| HU and cell counts | Previous fitted model, previous MCV relationship alone, three-day production smoothing, residence proportional to relative cell release within half to double baseline, low and high HU response sets (±20% on HbF induction, MCV coefficient and erythroid negative log retention) |
+| Dosing and PK | 200 mg once daily, morning–evening dependence 0 or 1, nonlinear binding |
+| Numerical accuracy | Half the ODE and PK time steps together on the first 10 paired draws per seed |
+
+The above are analyst-selected perturbations and scenarios. The HU changes bracket response amplitudes without implying a fitted covariance distribution. Do not convert these scenarios into posterior weights. The original frozen plan asked for independent longitudinal qualification and included a clinical decision context. The new paper uses an exploratory context because those requirements remain unresolved. The historical reports, modeling failures and original parameter assumptions must remain discoverable. Freeze code, plan and input digests at run start, and release only public aggregate extractions, code, analysis outputs and synthetic examples after review.

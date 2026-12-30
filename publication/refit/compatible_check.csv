@@ -1,0 +1,13 @@
+check,max_abs_diff,tolerance,passed
+stored joint posterior,4.085620730620576e-14,1e-08,True
+lam_ref,0.0,1e-08,True
+frailty_shape,1.4432899320127035e-15,1e-08,True
+dropout,1.1102230246251565e-16,1e-08,True
+reference cohort,5.684341886080801e-13,1e-08,True
+ery.survival_arc_weight,1.1102230246251565e-16,1e-08,True
+ery.survival_scale,0.0,1e-08,True
+earlier ery.hu_induction,7.229772336359019e-13,1e-08,True
+earlier paule.mcv_beta,0.0,1e-08,True
+earlier ery.supp_hu,1.3344880755994382e-13,1e-08,True
+current paule.mcv_beta,0.0,1e-08,True
+current paule.mcv_gamma,0.0,1e-08,True

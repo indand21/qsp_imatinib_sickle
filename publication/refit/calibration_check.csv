@@ -1,0 +1,13 @@
+check,max_abs_diff,tolerance,passed
+stored joint posterior,0.0,1e-08,True
+lam_ref,0.0,1e-08,True
+frailty_shape,0.0,1e-08,True
+dropout,0.0,1e-08,True
+reference cohort,0.0,1e-08,True
+ery.survival_arc_weight,0.0,1e-08,True
+ery.survival_scale,0.0,1e-08,True
+earlier ery.hu_induction,0.0,1e-08,True
+earlier paule.mcv_beta,0.0,1e-08,True
+earlier ery.supp_hu,0.0,1e-08,True
+current paule.mcv_beta,0.0,1e-08,True
+current paule.mcv_gamma,0.0,1e-08,True

@@ -1,0 +1,19 @@
+test,criterion,obtained,passed
+"code: final circulating counts, Hb and MCV",minimum measured state > 0 at week 52,minimum 2.109,True
+code: stable habitual equilibrium,"absolute week 1 to week 52 drift < 5% on Hb, HbF, ANC, Plt, MCV",worst plt +2.60%,True
+code: paired arms equal at zero add-on exposure,"identical events, signals and hemoglobin",identical,True
+code: integration step adequate,halving dt moves mean hemoglobin < 1%,0.000%,True
+code: marrow stress overrides active,ANC(no_im_supp) > ANC(2x_im_slope) + 0.2,5.62 vs 5.10,True
+Hb low pool,maximum absolute residual below 1e-10,1.11022e-16,True
+Hb high pool,maximum absolute residual below 1e-10,5.55112e-17,True
+reticulocyte count to mass,maximum absolute residual below 1e-10,6.66134e-16,True
+PK: imatinib 200 mg/day mean total mg/L,within 10% of proposal illustrative value,0.5828 vs 0.583,True
+PK: imatinib 200 mg/day mean total umol/L,within 10% of proposal illustrative value,1.1806 vs 1.18,True
+PK: imatinib 200 mg/day mean unbound umol/L,within 10% of proposal illustrative value,0.0590 vs 0.059,True
+PK: imatinib AUC24 100 mg bid,within 10% of dose/CL,13.983 vs 13.986 mg*h/L,True
+PK: imatinib AUC24 200 mg od,within 10% of dose/CL,13.984 vs 13.986 mg*h/L,True
+PK: Haouala 2013 AGP binding (normal AGP 0.52 g/L),"unbound fraction within [0.040, 0.060] (~5%)",fu=0.0529 (Cu=0.0624 uM),True
+PK: Pressiat HU 1000 mg AUC normal renal (eGFR 112),within 10% of Pressiat 2021 simulated AUC,131.5 vs 136.0 mg*h/L (-3.3%),True
+PK: Pressiat HU 1000 mg AUC moderate CKD (eGFR 47),within 10% of Pressiat 2021 simulated AUC,223.3 vs 228.0 mg*h/L (-2.1%),True
+PK: Pressiat HU 1000 mg AUC hyperfiltration (eGFR 138),within 10% of Pressiat 2021 simulated AUC,115.8 vs 107.0 mg*h/L (+8.2%),True
+PK: Paule 2011 HU 1000 mg AUC (70 kg),within 10% of dose/CL (86.2 mg*h/L),85.9 vs 86.2 mg*h/L,True

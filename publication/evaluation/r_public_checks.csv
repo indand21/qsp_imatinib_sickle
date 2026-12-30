@@ -1,0 +1,64 @@
+"domain","check","n","max_abs_error","tolerance","pass"
+"MSH","Reported HU minus placebo",11,1.06581410364015e-14,1e-10,TRUE
+"MSH","Reported 95% limits to two decimals",22,0.0048798595958317,0.005001,TRUE
+"MSH","hu means",174,0,1e-10,TRUE
+"MSH","hu SDs",174,0,1e-10,TRUE
+"MSH","hu signed errors",174,0,1e-10,TRUE
+"MSH","hu nominal denominators",138,0,0,TRUE
+"MSH","hu prespecified level rule",138,0,0,TRUE
+"MSH","placebo means",174,0,1e-10,TRUE
+"MSH","placebo SDs",174,0,1e-10,TRUE
+"MSH","placebo signed errors",174,0,1e-10,TRUE
+"MSH","placebo nominal denominators",138,0,0,TRUE
+"MSH","placebo prespecified level rule",138,0,0,TRUE
+"MSH","Simulated difference",138,0,1e-10,TRUE
+"MSH","Reported differences in simulated table",138,0,1e-10,TRUE
+"MSH","Difference of differences in complete profiles",90,0,1e-10,TRUE
+"MSH","Change of published differences",90,0,1e-10,TRUE
+"MSH","Opposite ARC direction across all timings and versions",18,0,0,TRUE
+"Attendance","Reported episode care fraction",1,0,1e-10,TRUE
+"Attendance","Reported episode partition",1,1.11022302462516e-16,1e-10,TRUE
+"Attendance","Same seed",600,0,0,TRUE
+"Attendance","Same follow-up",600,0,1e-10,TRUE
+"Attendance","Matched care assumptions",600,0,1e-10,TRUE
+"Attendance","Nominal intensity adjustment",600,0,1e-10,TRUE
+"Attendance","Risk of acute chest syndrome per episode",600,0,1e-10,TRUE
+"Attendance","control_episodes",600,0,0,TRUE
+"Attendance","control_rates",1800,0,1e-10,TRUE
+"Attendance","control_attended share",600,5.55111512312578e-17,1e-10,TRUE
+"Attendance","control_latent_count in fixed-episode case",200,0,0,TRUE
+"Attendance","control_acs_count in fixed-episode case",200,0,0,TRUE
+"Attendance","episodes",600,0,0,TRUE
+"Attendance","rates",1800,0,1e-10,TRUE
+"Attendance","attended share",600,0,1e-10,TRUE
+"Attendance","latent_count in fixed-episode case",200,0,0,TRUE
+"Attendance","acs_count in fixed-episode case",200,0,0,TRUE
+"Attendance","Attended ratios",600,2.22044604925031e-16,1e-10,TRUE
+"Attendance","Underlying ratios",600,3.33066907387547e-16,1e-10,TRUE
+"Attendance","Excess signals",600,0,1e-10,TRUE
+"Attendance","Difference in home days",600,0,1e-10,TRUE
+"Attendance","Joint criterion",600,0,0,TRUE
+"Attendance","reference all counts",7,0,0,TRUE
+"Attendance","reference all medians",12,0,1e-10,TRUE
+"Attendance","reference nonnegative counts",7,0,0,TRUE
+"Attendance","reference nonnegative medians",12,0,1e-10,TRUE
+"Attendance","fixed_episodes all counts",7,0,0,TRUE
+"Attendance","fixed_episodes all medians",12,0,1e-10,TRUE
+"Attendance","fixed_episodes all matched shifts",36,4.44089209850063e-16,1e-10,TRUE
+"Attendance","fixed_episodes nonnegative counts",7,0,0,TRUE
+"Attendance","fixed_episodes nonnegative medians",12,0,1e-10,TRUE
+"Attendance","fixed_episodes nonnegative matched shifts",36,4.44089209850063e-16,1e-10,TRUE
+"Attendance","fixed_nominal all counts",7,0,0,TRUE
+"Attendance","fixed_nominal all medians",12,0,1e-10,TRUE
+"Attendance","fixed_nominal all matched shifts",36,8.88178419700125e-16,1e-10,TRUE
+"Attendance","fixed_nominal nonnegative counts",7,0,0,TRUE
+"Attendance","fixed_nominal nonnegative medians",12,0,1e-10,TRUE
+"Attendance","fixed_nominal nonnegative matched shifts",36,8.88178419700125e-16,1e-10,TRUE
+"Band 3","Width conditional on evaluable count",5,1.22968302207482e-12,1e-10,TRUE
+"Band 3","Retention at planned recruitment",5,3.33066907387547e-16,1e-10,TRUE
+"Band 3","Coverage threshold",1125,0,0,TRUE
+"Band 3","Coverage probability",1125,8.32667268468867e-16,1e-10,TRUE
+"Band 3","Probability of both coverage and width",1125,2.35536035120276e-11,1e-10,TRUE
+"Band 3","Illustrative margin for reference response",32,1.97064586870965e-15,1e-10,TRUE
+"Band 3","Required mean for target assurance",32,1.08468789505878e-13,1e-10,TRUE
+"Band 3","Limit with complete phosphorylation blockade",16,5.55111512312578e-17,1e-10,TRUE

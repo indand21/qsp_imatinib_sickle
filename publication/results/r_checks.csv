@@ -1,0 +1,434 @@
+"check","n","max_abs_error","tolerance","pass"
+"primary episode partition",4800,0,1e-06,TRUE
+"primary attendance",4800,0,1e-06,TRUE
+"primary rate",4800,0,1e-06,TRUE
+"primary eligible",2400,0,1e-06,TRUE
+"primary years",2400,0,1e-06,TRUE
+"primary rate ratio",2400,3.33066907387547e-16,1e-06,TRUE
+"primary excess signal",2400,8.88178419700125e-16,1e-06,TRUE
+"primary avoidance",2400,0,1e-06,TRUE
+"distribution rate_ratio",6,1.11022302462516e-16,1e-06,TRUE
+"distribution excess_signal_pp",6,0,1e-06,TRUE
+"distribution rate",6,8.88178419700125e-16,1e-06,TRUE
+"distribution control_rate",6,4.44089209850063e-16,1e-06,TRUE
+"distribution signal_risk",6,8.88178419700125e-16,1e-06,TRUE
+"distribution control_signal_risk",6,0,1e-06,TRUE
+"distribution excess_latent_pp",6,0,1e-06,TRUE
+"distribution events_avoided_per_100py",6,2.8421709430404e-14,1e-06,TRUE
+"distribution vascular_rr",6,1.11022302462516e-16,1e-06,TRUE
+"distribution delta_acs_rate",6,1.73472347597681e-18,1e-06,TRUE
+"distribution delta_home_pain_days",6,5.55111512312578e-17,1e-06,TRUE
+"distribution delta_attended_pp",6,4.44089209850063e-16,1e-06,TRUE
+"distribution days_off_hu",6,0,1e-06,TRUE
+"distribution delta_hu_policy_loss_pp",6,4.44089209850063e-16,1e-06,TRUE
+"distribution membrane_effect",6,0,1e-06,TRUE
+"distribution unbound_umol",6,0,1e-06,TRUE
+"distribution red_cell_umol",6,2.77555756156289e-17,1e-06,TRUE
+"distribution delta_sig_retic_pp",6,8.88178419700125e-16,1e-06,TRUE
+"distribution delta_sig_anc_pp",6,3.5527136788005e-15,1e-06,TRUE
+"distribution delta_sig_plt_pp",6,1.11022302462516e-16,1e-06,TRUE
+"distribution safety_n",6,4.44089209850063e-16,1e-06,TRUE
+"distribution person_years",6,2.27373675443232e-13,1e-06,TRUE
+"batch pooled",9,1.15216863827428e-13,1e-06,TRUE
+"batch 1",9,4.19109191795997e-15,1e-06,TRUE
+"batch 2",9,3.52496677680225e-13,1e-06,TRUE
+"threshold 1",3,2.26684122861531e-13,1e-06,TRUE
+"threshold 2",3,3.55488208314547e-15,1e-06,TRUE
+"threshold 3",3,1.09096759404181e-14,1e-06,TRUE
+"threshold 4",3,3.58839694070134e-13,1e-06,TRUE
+"threshold 5",3,1.15216863827428e-13,1e-06,TRUE
+"threshold 6",3,3.12250225675825e-17,1e-06,TRUE
+"threshold 7",3,1.3459719450104e-13,1e-06,TRUE
+"threshold 8",3,2.10248485288389e-15,1e-06,TRUE
+"threshold 9",3,2.77555756156289e-16,1e-06,TRUE
+"individual risk sets 1 control",8,2.27373675443232e-13,1e-06,TRUE
+"individual risk sets 1 primary_addon",8,2.27373675443232e-13,1e-06,TRUE
+"individual risk sets 2 control",8,4.54747350886464e-13,1e-06,TRUE
+"individual risk sets 2 primary_addon",8,4.54747350886464e-13,1e-06,TRUE
+"sensitivity episode partition",9240,0,1e-06,TRUE
+"sensitivity attendance",9240,1.11022302462516e-16,1e-06,TRUE
+"sensitivity rate",9240,0,1e-06,TRUE
+"sensitivity eligible",4620,0,1e-06,TRUE
+"sensitivity years",4620,0,1e-06,TRUE
+"sensitivity rate ratio",4620,3.33066907387547e-16,1e-06,TRUE
+"sensitivity excess signal",4620,8.88178419700125e-16,1e-06,TRUE
+"sensitivity avoidance",4620,0,1e-06,TRUE
+"paired change reference rate_ratio",7,0,1e-06,TRUE
+"paired change reference excess_signal_pp",7,0,1e-06,TRUE
+"paired change reference vascular_rr",7,0,1e-06,TRUE
+"paired change reference delta_acs_rate",7,0,1e-06,TRUE
+"paired change reference delta_home_pain_days",7,0,1e-06,TRUE
+"paired change reference delta_attended_pp",7,0,1e-06,TRUE
+"paired change reference delta_hu_policy_loss_pp",7,0,1e-06,TRUE
+"paired change reference membrane_effect",7,0,1e-06,TRUE
+"paired change reference unbound_umol",7,0,1e-06,TRUE
+"paired change reference red_cell_umol",7,0,1e-06,TRUE
+"paired change reference hb",7,0,1e-06,TRUE
+"paired change reference hbf",7,0,1e-06,TRUE
+"paired change reference mcv",7,0,1e-06,TRUE
+"paired change reference retic",7,0,1e-06,TRUE
+"paired change reference anc",7,0,1e-06,TRUE
+"paired change reference plt",7,0,1e-06,TRUE
+"matched reference",7,0,1e-06,TRUE
+"paired change biomarker_only rate_ratio",7,0,1e-06,TRUE
+"paired change biomarker_only excess_signal_pp",7,0,1e-06,TRUE
+"paired change biomarker_only vascular_rr",7,5.55111512312578e-17,1e-06,TRUE
+"paired change biomarker_only delta_acs_rate",7,3.46944695195361e-18,1e-06,TRUE
+"paired change biomarker_only delta_home_pain_days",7,1.11022302462516e-16,1e-06,TRUE
+"paired change biomarker_only delta_attended_pp",7,4.44089209850063e-16,1e-06,TRUE
+"paired change biomarker_only delta_hu_policy_loss_pp",7,0,1e-06,TRUE
+"paired change biomarker_only membrane_effect",7,0,1e-06,TRUE
+"paired change biomarker_only unbound_umol",7,0,1e-06,TRUE
+"paired change biomarker_only red_cell_umol",7,0,1e-06,TRUE
+"paired change biomarker_only hb",7,0,1e-06,TRUE
+"paired change biomarker_only hbf",7,0,1e-06,TRUE
+"paired change biomarker_only mcv",7,0,1e-06,TRUE
+"paired change biomarker_only retic",7,0,1e-06,TRUE
+"paired change biomarker_only anc",7,0,1e-06,TRUE
+"paired change biomarker_only plt",7,0,1e-06,TRUE
+"matched biomarker_only",7,0,1e-06,TRUE
+"paired change delayed_release rate_ratio",7,0,1e-06,TRUE
+"paired change delayed_release excess_signal_pp",7,1.38777878078145e-17,1e-06,TRUE
+"paired change delayed_release vascular_rr",7,2.16840434497101e-19,1e-06,TRUE
+"paired change delayed_release delta_acs_rate",7,0,1e-06,TRUE
+"paired change delayed_release delta_home_pain_days",7,0,1e-06,TRUE
+"paired change delayed_release delta_attended_pp",7,1.38777878078145e-17,1e-06,TRUE
+"paired change delayed_release delta_hu_policy_loss_pp",7,3.46944695195361e-18,1e-06,TRUE
+"paired change delayed_release membrane_effect",7,1.35525271560688e-20,1e-06,TRUE
+"paired change delayed_release unbound_umol",7,1.35525271560688e-20,1e-06,TRUE
+"paired change delayed_release red_cell_umol",7,4.33680868994202e-19,1e-06,TRUE
+"paired change delayed_release hb",7,0,1e-06,TRUE
+"paired change delayed_release hbf",7,1.73472347597681e-18,1e-06,TRUE
+"paired change delayed_release mcv",7,6.93889390390723e-18,1e-06,TRUE
+"paired change delayed_release retic",7,0,1e-06,TRUE
+"paired change delayed_release anc",7,8.67361737988404e-19,1e-06,TRUE
+"paired change delayed_release plt",7,0,1e-06,TRUE
+"matched delayed_release",7,0,1e-06,TRUE
+"paired change fine_grid rate_ratio",7,0,1e-06,TRUE
+"paired change fine_grid excess_signal_pp",7,2.77555756156289e-17,1e-06,TRUE
+"paired change fine_grid vascular_rr",7,5.42101086242752e-20,1e-06,TRUE
+"paired change fine_grid delta_acs_rate",7,5.42101086242752e-20,1e-06,TRUE
+"paired change fine_grid delta_home_pain_days",7,0,1e-06,TRUE
+"paired change fine_grid delta_attended_pp",7,0,1e-06,TRUE
+"paired change fine_grid delta_hu_policy_loss_pp",7,0,1e-06,TRUE
+"paired change fine_grid membrane_effect",7,0,1e-06,TRUE
+"paired change fine_grid unbound_umol",7,0,1e-06,TRUE
+"paired change fine_grid red_cell_umol",7,0,1e-06,TRUE
+"paired change fine_grid hb",7,5.42101086242752e-20,1e-06,TRUE
+"paired change fine_grid hbf",7,0,1e-06,TRUE
+"paired change fine_grid mcv",7,0,1e-06,TRUE
+"paired change fine_grid retic",7,2.77555756156289e-17,1e-06,TRUE
+"paired change fine_grid anc",7,4.33680868994202e-19,1e-06,TRUE
+"paired change fine_grid plt",7,0,1e-06,TRUE
+"matched fine_grid",7,0,1e-06,TRUE
+"paired change high_hu_response rate_ratio",7,0,1e-06,TRUE
+"paired change high_hu_response excess_signal_pp",7,5.55111512312578e-17,1e-06,TRUE
+"paired change high_hu_response vascular_rr",7,0,1e-06,TRUE
+"paired change high_hu_response delta_acs_rate",7,4.33680868994202e-19,1e-06,TRUE
+"paired change high_hu_response delta_home_pain_days",7,0,1e-06,TRUE
+"paired change high_hu_response delta_attended_pp",7,0,1e-06,TRUE
+"paired change high_hu_response delta_hu_policy_loss_pp",7,2.77555756156289e-17,1e-06,TRUE
+"paired change high_hu_response membrane_effect",7,1.0842021724855e-19,1e-06,TRUE
+"paired change high_hu_response unbound_umol",7,1.35525271560688e-20,1e-06,TRUE
+"paired change high_hu_response red_cell_umol",7,5.42101086242752e-20,1e-06,TRUE
+"paired change high_hu_response hb",7,0,1e-06,TRUE
+"paired change high_hu_response hbf",7,0,1e-06,TRUE
+"paired change high_hu_response mcv",7,2.77555756156289e-17,1e-06,TRUE
+"paired change high_hu_response retic",7,1.66533453693773e-16,1e-06,TRUE
+"paired change high_hu_response anc",7,0,1e-06,TRUE
+"paired change high_hu_response plt",7,0,1e-06,TRUE
+"matched high_hu_response",7,0,1e-06,TRUE
+"paired change low_hu_response rate_ratio",7,0,1e-06,TRUE
+"paired change low_hu_response excess_signal_pp",7,0,1e-06,TRUE
+"paired change low_hu_response vascular_rr",7,0,1e-06,TRUE
+"paired change low_hu_response delta_acs_rate",7,2.16840434497101e-19,1e-06,TRUE
+"paired change low_hu_response delta_home_pain_days",7,3.46944695195361e-18,1e-06,TRUE
+"paired change low_hu_response delta_attended_pp",7,6.93889390390723e-18,1e-06,TRUE
+"paired change low_hu_response delta_hu_policy_loss_pp",7,1.38777878078145e-17,1e-06,TRUE
+"paired change low_hu_response membrane_effect",7,1.35525271560688e-20,1e-06,TRUE
+"paired change low_hu_response unbound_umol",7,5.42101086242752e-20,1e-06,TRUE
+"paired change low_hu_response red_cell_umol",7,5.42101086242752e-20,1e-06,TRUE
+"paired change low_hu_response hb",7,0,1e-06,TRUE
+"paired change low_hu_response hbf",7,1.73472347597681e-18,1e-06,TRUE
+"paired change low_hu_response mcv",7,2.77555756156289e-17,1e-06,TRUE
+"paired change low_hu_response retic",7,6.93889390390723e-18,1e-06,TRUE
+"paired change low_hu_response anc",7,1.73472347597681e-18,1e-06,TRUE
+"paired change low_hu_response plt",7,0,1e-06,TRUE
+"matched low_hu_response",7,0,1e-06,TRUE
+"paired change marrow_double rate_ratio",7,1.73472347597681e-18,1e-06,TRUE
+"paired change marrow_double excess_signal_pp",7,1.77635683940025e-15,1e-06,TRUE
+"paired change marrow_double vascular_rr",7,0,1e-06,TRUE
+"paired change marrow_double delta_acs_rate",7,3.46944695195361e-18,1e-06,TRUE
+"paired change marrow_double delta_home_pain_days",7,0,1e-06,TRUE
+"paired change marrow_double delta_attended_pp",7,0,1e-06,TRUE
+"paired change marrow_double delta_hu_policy_loss_pp",7,2.22044604925031e-16,1e-06,TRUE
+"paired change marrow_double membrane_effect",7,1.38777878078145e-17,1e-06,TRUE
+"paired change marrow_double unbound_umol",7,1.35525271560688e-20,1e-06,TRUE
+"paired change marrow_double red_cell_umol",7,0,1e-06,TRUE
+"paired change marrow_double hb",7,0,1e-06,TRUE
+"paired change marrow_double hbf",7,0,1e-06,TRUE
+"paired change marrow_double mcv",7,3.46944695195361e-18,1e-06,TRUE
+"paired change marrow_double retic",7,4.44089209850063e-16,1e-06,TRUE
+"paired change marrow_double anc",7,5.55111512312578e-17,1e-06,TRUE
+"paired change marrow_double plt",7,1.77635683940025e-15,1e-06,TRUE
+"matched marrow_double",7,0,1e-06,TRUE
+"paired change marrow_none rate_ratio",7,6.93889390390723e-18,1e-06,TRUE
+"paired change marrow_none excess_signal_pp",7,0,1e-06,TRUE
+"paired change marrow_none vascular_rr",7,0,1e-06,TRUE
+"paired change marrow_none delta_acs_rate",7,8.67361737988404e-19,1e-06,TRUE
+"paired change marrow_none delta_home_pain_days",7,5.55111512312578e-17,1e-06,TRUE
+"paired change marrow_none delta_attended_pp",7,0,1e-06,TRUE
+"paired change marrow_none delta_hu_policy_loss_pp",7,0,1e-06,TRUE
+"paired change marrow_none membrane_effect",7,6.93889390390723e-18,1e-06,TRUE
+"paired change marrow_none unbound_umol",7,8.67361737988404e-19,1e-06,TRUE
+"paired change marrow_none red_cell_umol",7,2.77555756156289e-17,1e-06,TRUE
+"paired change marrow_none hb",7,0,1e-06,TRUE
+"paired change marrow_none hbf",7,0,1e-06,TRUE
+"paired change marrow_none mcv",7,0,1e-06,TRUE
+"paired change marrow_none retic",7,3.5527136788005e-15,1e-06,TRUE
+"paired change marrow_none anc",7,0,1e-06,TRUE
+"paired change marrow_none plt",7,6.93889390390723e-18,1e-06,TRUE
+"matched marrow_none",7,0,1e-06,TRUE
+"paired change no_effect rate_ratio",7,5.55111512312578e-17,1e-06,TRUE
+"paired change no_effect excess_signal_pp",7,0,1e-06,TRUE
+"paired change no_effect vascular_rr",7,5.55111512312578e-17,1e-06,TRUE
+"paired change no_effect delta_acs_rate",7,1.38777878078145e-17,1e-06,TRUE
+"paired change no_effect delta_home_pain_days",7,0,1e-06,TRUE
+"paired change no_effect delta_attended_pp",7,0,1e-06,TRUE
+"paired change no_effect delta_hu_policy_loss_pp",7,6.93889390390723e-18,1e-06,TRUE
+"paired change no_effect membrane_effect",7,6.93889390390723e-18,1e-06,TRUE
+"paired change no_effect unbound_umol",7,0,1e-06,TRUE
+"paired change no_effect red_cell_umol",7,0,1e-06,TRUE
+"paired change no_effect hb",7,6.93889390390723e-18,1e-06,TRUE
+"paired change no_effect hbf",7,0,1e-06,TRUE
+"paired change no_effect mcv",7,0,1e-06,TRUE
+"paired change no_effect retic",7,1.38777878078145e-16,1e-06,TRUE
+"paired change no_effect anc",7,0,1e-06,TRUE
+"paired change no_effect plt",7,0,1e-06,TRUE
+"matched no_effect",7,0,1e-06,TRUE
+"paired change no_membrane rate_ratio",7,0,1e-06,TRUE
+"paired change no_membrane excess_signal_pp",7,0,1e-06,TRUE
+"paired change no_membrane vascular_rr",7,5.55111512312578e-17,1e-06,TRUE
+"paired change no_membrane delta_acs_rate",7,1.38777878078145e-17,1e-06,TRUE
+"paired change no_membrane delta_home_pain_days",7,5.55111512312578e-17,1e-06,TRUE
+"paired change no_membrane delta_attended_pp",7,2.77555756156289e-17,1e-06,TRUE
+"paired change no_membrane delta_hu_policy_loss_pp",7,6.93889390390723e-18,1e-06,TRUE
+"paired change no_membrane membrane_effect",7,6.93889390390723e-18,1e-06,TRUE
+"paired change no_membrane unbound_umol",7,0,1e-06,TRUE
+"paired change no_membrane red_cell_umol",7,0,1e-06,TRUE
+"paired change no_membrane hb",7,6.93889390390723e-18,1e-06,TRUE
+"paired change no_membrane hbf",7,0,1e-06,TRUE
+"paired change no_membrane mcv",7,0,1e-06,TRUE
+"paired change no_membrane retic",7,1.38777878078145e-16,1e-06,TRUE
+"paired change no_membrane anc",7,0,1e-06,TRUE
+"paired change no_membrane plt",7,0,1e-06,TRUE
+"matched no_membrane",7,0,1e-06,TRUE
+"paired change nonlinear_binding rate_ratio",7,0,1e-06,TRUE
+"paired change nonlinear_binding excess_signal_pp",7,4.44089209850063e-16,1e-06,TRUE
+"paired change nonlinear_binding vascular_rr",7,0,1e-06,TRUE
+"paired change nonlinear_binding delta_acs_rate",7,8.67361737988404e-19,1e-06,TRUE
+"paired change nonlinear_binding delta_home_pain_days",7,1.11022302462516e-16,1e-06,TRUE
+"paired change nonlinear_binding delta_attended_pp",7,0,1e-06,TRUE
+"paired change nonlinear_binding delta_hu_policy_loss_pp",7,5.55111512312578e-17,1e-06,TRUE
+"paired change nonlinear_binding membrane_effect",7,0,1e-06,TRUE
+"paired change nonlinear_binding unbound_umol",7,0,1e-06,TRUE
+"paired change nonlinear_binding red_cell_umol",7,6.93889390390723e-18,1e-06,TRUE
+"paired change nonlinear_binding hb",7,0,1e-06,TRUE
+"paired change nonlinear_binding hbf",7,6.93889390390723e-18,1e-06,TRUE
+"paired change nonlinear_binding mcv",7,1.11022302462516e-16,1e-06,TRUE
+"paired change nonlinear_binding retic",7,4.44089209850063e-16,1e-06,TRUE
+"paired change nonlinear_binding anc",7,2.77555756156289e-17,1e-06,TRUE
+"paired change nonlinear_binding plt",7,3.5527136788005e-15,1e-06,TRUE
+"matched nonlinear_binding",7,0,1e-06,TRUE
+"paired change old_mcv rate_ratio",7,0,1e-06,TRUE
+"paired change old_mcv excess_signal_pp",7,2.77555756156289e-17,1e-06,TRUE
+"paired change old_mcv vascular_rr",7,5.42101086242752e-20,1e-06,TRUE
+"paired change old_mcv delta_acs_rate",7,0,1e-06,TRUE
+"paired change old_mcv delta_home_pain_days",7,3.46944695195361e-18,1e-06,TRUE
+"paired change old_mcv delta_attended_pp",7,3.46944695195361e-18,1e-06,TRUE
+"paired change old_mcv delta_hu_policy_loss_pp",7,3.46944695195361e-18,1e-06,TRUE
+"paired change old_mcv membrane_effect",7,0,1e-06,TRUE
+"paired change old_mcv unbound_umol",7,2.71050543121376e-20,1e-06,TRUE
+"paired change old_mcv red_cell_umol",7,0,1e-06,TRUE
+"paired change old_mcv hb",7,0,1e-06,TRUE
+"paired change old_mcv hbf",7,0,1e-06,TRUE
+"paired change old_mcv mcv",7,0,1e-06,TRUE
+"paired change old_mcv retic",7,0,1e-06,TRUE
+"paired change old_mcv anc",7,8.67361737988404e-19,1e-06,TRUE
+"paired change old_mcv plt",7,0,1e-06,TRUE
+"matched old_mcv",7,0,1e-06,TRUE
+"paired change old_model rate_ratio",7,0,1e-06,TRUE
+"paired change old_model excess_signal_pp",7,5.55111512312578e-17,1e-06,TRUE
+"paired change old_model vascular_rr",7,0,1e-06,TRUE
+"paired change old_model delta_acs_rate",7,0,1e-06,TRUE
+"paired change old_model delta_home_pain_days",7,0,1e-06,TRUE
+"paired change old_model delta_attended_pp",7,0,1e-06,TRUE
+"paired change old_model delta_hu_policy_loss_pp",7,0,1e-06,TRUE
+"paired change old_model membrane_effect",7,0,1e-06,TRUE
+"paired change old_model unbound_umol",7,1.6940658945086e-21,1e-06,TRUE
+"paired change old_model red_cell_umol",7,0,1e-06,TRUE
+"paired change old_model hb",7,0,1e-06,TRUE
+"paired change old_model hbf",7,3.46944695195361e-18,1e-06,TRUE
+"paired change old_model mcv",7,1.11022302462516e-16,1e-06,TRUE
+"paired change old_model retic",7,0,1e-06,TRUE
+"paired change old_model anc",7,1.73472347597681e-18,1e-06,TRUE
+"paired change old_model plt",7,0,1e-06,TRUE
+"matched old_model",7,0,1e-06,TRUE
+"paired change once_daily rate_ratio",7,1.73472347597681e-18,1e-06,TRUE
+"paired change once_daily excess_signal_pp",7,2.22044604925031e-16,1e-06,TRUE
+"paired change once_daily vascular_rr",7,8.67361737988404e-19,1e-06,TRUE
+"paired change once_daily delta_acs_rate",7,0,1e-06,TRUE
+"paired change once_daily delta_home_pain_days",7,0,1e-06,TRUE
+"paired change once_daily delta_attended_pp",7,4.33680868994202e-19,1e-06,TRUE
+"paired change once_daily delta_hu_policy_loss_pp",7,6.93889390390723e-18,1e-06,TRUE
+"paired change once_daily membrane_effect",7,0,1e-06,TRUE
+"paired change once_daily unbound_umol",7,2.16840434497101e-19,1e-06,TRUE
+"paired change once_daily red_cell_umol",7,0,1e-06,TRUE
+"paired change once_daily hb",7,1.73472347597681e-18,1e-06,TRUE
+"paired change once_daily hbf",7,0,1e-06,TRUE
+"paired change once_daily mcv",7,1.38777878078145e-17,1e-06,TRUE
+"paired change once_daily retic",7,0,1e-06,TRUE
+"paired change once_daily anc",7,6.93889390390723e-18,1e-06,TRUE
+"paired change once_daily plt",7,0,1e-06,TRUE
+"matched once_daily",7,0,1e-06,TRUE
+"paired change pain_only rate_ratio",7,2.77555756156289e-17,1e-06,TRUE
+"paired change pain_only excess_signal_pp",7,0,1e-06,TRUE
+"paired change pain_only vascular_rr",7,5.55111512312578e-17,1e-06,TRUE
+"paired change pain_only delta_acs_rate",7,3.46944695195361e-18,1e-06,TRUE
+"paired change pain_only delta_home_pain_days",7,0,1e-06,TRUE
+"paired change pain_only delta_attended_pp",7,2.22044604925031e-16,1e-06,TRUE
+"paired change pain_only delta_hu_policy_loss_pp",7,6.93889390390723e-18,1e-06,TRUE
+"paired change pain_only membrane_effect",7,6.93889390390723e-18,1e-06,TRUE
+"paired change pain_only unbound_umol",7,0,1e-06,TRUE
+"paired change pain_only red_cell_umol",7,0,1e-06,TRUE
+"paired change pain_only hb",7,6.93889390390723e-18,1e-06,TRUE
+"paired change pain_only hbf",7,0,1e-06,TRUE
+"paired change pain_only mcv",7,0,1e-06,TRUE
+"paired change pain_only retic",7,1.38777878078145e-16,1e-06,TRUE
+"paired change pain_only anc",7,0,1e-06,TRUE
+"paired change pain_only plt",7,0,1e-06,TRUE
+"matched pain_only",7,0,1e-06,TRUE
+"paired change pm_identical rate_ratio",7,8.67361737988404e-19,1e-06,TRUE
+"paired change pm_identical excess_signal_pp",7,0,1e-06,TRUE
+"paired change pm_identical vascular_rr",7,8.67361737988404e-19,1e-06,TRUE
+"paired change pm_identical delta_acs_rate",7,2.16840434497101e-19,1e-06,TRUE
+"paired change pm_identical delta_home_pain_days",7,1.38777878078145e-17,1e-06,TRUE
+"paired change pm_identical delta_attended_pp",7,6.93889390390723e-18,1e-06,TRUE
+"paired change pm_identical delta_hu_policy_loss_pp",7,0,1e-06,TRUE
+"paired change pm_identical membrane_effect",7,8.67361737988404e-19,1e-06,TRUE
+"paired change pm_identical unbound_umol",7,0,1e-06,TRUE
+"paired change pm_identical red_cell_umol",7,5.42101086242752e-20,1e-06,TRUE
+"paired change pm_identical hb",7,0,1e-06,TRUE
+"paired change pm_identical hbf",7,0,1e-06,TRUE
+"paired change pm_identical mcv",7,0,1e-06,TRUE
+"paired change pm_identical retic",7,1.11022302462516e-16,1e-06,TRUE
+"paired change pm_identical anc",7,0,1e-06,TRUE
+"paired change pm_identical plt",7,2.22044604925031e-16,1e-06,TRUE
+"matched pm_identical",7,0,1e-06,TRUE
+"paired change pm_independent rate_ratio",7,0,1e-06,TRUE
+"paired change pm_independent excess_signal_pp",7,2.77555756156289e-17,1e-06,TRUE
+"paired change pm_independent vascular_rr",7,4.33680868994202e-19,1e-06,TRUE
+"paired change pm_independent delta_acs_rate",7,0,1e-06,TRUE
+"paired change pm_independent delta_home_pain_days",7,6.93889390390723e-18,1e-06,TRUE
+"paired change pm_independent delta_attended_pp",7,6.93889390390723e-18,1e-06,TRUE
+"paired change pm_independent delta_hu_policy_loss_pp",7,3.46944695195361e-18,1e-06,TRUE
+"paired change pm_independent membrane_effect",7,8.67361737988404e-19,1e-06,TRUE
+"paired change pm_independent unbound_umol",7,2.71050543121376e-20,1e-06,TRUE
+"paired change pm_independent red_cell_umol",7,1.0842021724855e-19,1e-06,TRUE
+"paired change pm_independent hb",7,3.46944695195361e-18,1e-06,TRUE
+"paired change pm_independent hbf",7,0,1e-06,TRUE
+"paired change pm_independent mcv",7,0,1e-06,TRUE
+"paired change pm_independent retic",7,0,1e-06,TRUE
+"paired change pm_independent anc",7,4.33680868994202e-19,1e-06,TRUE
+"paired change pm_independent plt",7,2.22044604925031e-16,1e-06,TRUE
+"matched pm_independent",7,0,1e-06,TRUE
+"paired change strong_care rate_ratio",7,6.93889390390723e-18,1e-06,TRUE
+"paired change strong_care excess_signal_pp",7,0,1e-06,TRUE
+"paired change strong_care vascular_rr",7,0,1e-06,TRUE
+"paired change strong_care delta_acs_rate",7,0,1e-06,TRUE
+"paired change strong_care delta_home_pain_days",7,2.22044604925031e-16,1e-06,TRUE
+"paired change strong_care delta_attended_pp",7,4.44089209850063e-16,1e-06,TRUE
+"paired change strong_care delta_hu_policy_loss_pp",7,0,1e-06,TRUE
+"paired change strong_care membrane_effect",7,0,1e-06,TRUE
+"paired change strong_care unbound_umol",7,0,1e-06,TRUE
+"paired change strong_care red_cell_umol",7,0,1e-06,TRUE
+"paired change strong_care hb",7,0,1e-06,TRUE
+"paired change strong_care hbf",7,0,1e-06,TRUE
+"paired change strong_care mcv",7,0,1e-06,TRUE
+"paired change strong_care retic",7,0,1e-06,TRUE
+"paired change strong_care anc",7,0,1e-06,TRUE
+"paired change strong_care plt",7,0,1e-06,TRUE
+"matched strong_care",7,0,1e-06,TRUE
+"paired change strong_membrane rate_ratio",7,0,1e-06,TRUE
+"paired change strong_membrane excess_signal_pp",7,0,1e-06,TRUE
+"paired change strong_membrane vascular_rr",7,1.11022302462516e-16,1e-06,TRUE
+"paired change strong_membrane delta_acs_rate",7,0,1e-06,TRUE
+"paired change strong_membrane delta_home_pain_days",7,0,1e-06,TRUE
+"paired change strong_membrane delta_attended_pp",7,2.77555756156289e-17,1e-06,TRUE
+"paired change strong_membrane delta_hu_policy_loss_pp",7,6.93889390390723e-18,1e-06,TRUE
+"paired change strong_membrane membrane_effect",7,0,1e-06,TRUE
+"paired change strong_membrane unbound_umol",7,0,1e-06,TRUE
+"paired change strong_membrane red_cell_umol",7,8.67361737988404e-19,1e-06,TRUE
+"paired change strong_membrane hb",7,2.77555756156289e-17,1e-06,TRUE
+"paired change strong_membrane hbf",7,0,1e-06,TRUE
+"paired change strong_membrane mcv",7,0,1e-06,TRUE
+"paired change strong_membrane retic",7,0,1e-06,TRUE
+"paired change strong_membrane anc",7,3.46944695195361e-18,1e-06,TRUE
+"paired change strong_membrane plt",7,0,1e-06,TRUE
+"matched strong_membrane",7,0,1e-06,TRUE
+"paired change variable_residence rate_ratio",7,0,1e-06,TRUE
+"paired change variable_residence excess_signal_pp",7,1.35525271560688e-20,1e-06,TRUE
+"paired change variable_residence vascular_rr",7,0,1e-06,TRUE
+"paired change variable_residence delta_acs_rate",7,8.67361737988404e-19,1e-06,TRUE
+"paired change variable_residence delta_home_pain_days",7,0,1e-06,TRUE
+"paired change variable_residence delta_attended_pp",7,1.38777878078145e-17,1e-06,TRUE
+"paired change variable_residence delta_hu_policy_loss_pp",7,5.55111512312578e-17,1e-06,TRUE
+"paired change variable_residence membrane_effect",7,3.46944695195361e-18,1e-06,TRUE
+"paired change variable_residence unbound_umol",7,4.33680868994202e-19,1e-06,TRUE
+"paired change variable_residence red_cell_umol",7,6.93889390390723e-18,1e-06,TRUE
+"paired change variable_residence hb",7,5.42101086242752e-20,1e-06,TRUE
+"paired change variable_residence hbf",7,0,1e-06,TRUE
+"paired change variable_residence mcv",7,0,1e-06,TRUE
+"paired change variable_residence retic",7,0,1e-06,TRUE
+"paired change variable_residence anc",7,6.93889390390723e-18,1e-06,TRUE
+"paired change variable_residence plt",7,2.77555756156289e-17,1e-06,TRUE
+"matched variable_residence",7,0,1e-06,TRUE
+"paired change vascular rate_ratio",7,6.93889390390723e-18,1e-06,TRUE
+"paired change vascular excess_signal_pp",7,0,1e-06,TRUE
+"paired change vascular vascular_rr",7,0,1e-06,TRUE
+"paired change vascular delta_acs_rate",7,0,1e-06,TRUE
+"paired change vascular delta_home_pain_days",7,5.55111512312578e-17,1e-06,TRUE
+"paired change vascular delta_attended_pp",7,8.88178419700125e-16,1e-06,TRUE
+"paired change vascular delta_hu_policy_loss_pp",7,0,1e-06,TRUE
+"paired change vascular membrane_effect",7,0,1e-06,TRUE
+"paired change vascular unbound_umol",7,0,1e-06,TRUE
+"paired change vascular red_cell_umol",7,0,1e-06,TRUE
+"paired change vascular hb",7,0,1e-06,TRUE
+"paired change vascular hbf",7,0,1e-06,TRUE
+"paired change vascular mcv",7,0,1e-06,TRUE
+"paired change vascular retic",7,0,1e-06,TRUE
+"paired change vascular anc",7,0,1e-06,TRUE
+"paired change vascular plt",7,0,1e-06,TRUE
+"matched vascular",7,0,1e-06,TRUE
+"paired change visit_variation rate_ratio",7,1.73472347597681e-18,1e-06,TRUE
+"paired change visit_variation excess_signal_pp",7,8.88178419700125e-16,1e-06,TRUE
+"paired change visit_variation vascular_rr",7,8.67361737988404e-19,1e-06,TRUE
+"paired change visit_variation delta_acs_rate",7,0,1e-06,TRUE
+"paired change visit_variation delta_home_pain_days",7,0,1e-06,TRUE
+"paired change visit_variation delta_attended_pp",7,5.55111512312578e-17,1e-06,TRUE
+"paired change visit_variation delta_hu_policy_loss_pp",7,1.11022302462516e-16,1e-06,TRUE
+"paired change visit_variation membrane_effect",7,3.46944695195361e-18,1e-06,TRUE
+"paired change visit_variation unbound_umol",7,0,1e-06,TRUE
+"paired change visit_variation red_cell_umol",7,3.46944695195361e-18,1e-06,TRUE
+"paired change visit_variation hb",7,0,1e-06,TRUE
+"paired change visit_variation hbf",7,1.38777878078145e-17,1e-06,TRUE
+"paired change visit_variation mcv",7,2.22044604925031e-16,1e-06,TRUE
+"paired change visit_variation retic",7,1.77635683940025e-15,1e-06,TRUE
+"paired change visit_variation anc",7,2.77555756156289e-17,1e-06,TRUE
+"paired change visit_variation plt",7,0,1e-06,TRUE
+"matched visit_variation",7,0,1e-06,TRUE
+"nested rate_ratio",2,1.73472347597681e-18,1e-06,TRUE
+"nested excess_signal_pp",2,5.55111512312578e-17,1e-06,TRUE
+"nested vascular_rr",2,1.73472347597681e-18,1e-06,TRUE
+"nested joint",2,6.07153216591882e-17,1e-06,TRUE
+"nested disagreement",2,0,1e-06,TRUE

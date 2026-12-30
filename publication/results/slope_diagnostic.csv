@@ -1,0 +1,4 @@
+slope,n,attended_lower,attended_lower_latent_not_lower,equal_latent,latent_up_at_least_one_pct,attended_target_only,both_rate_targets,joint,joint_and_latent,median_attended_rr,median_latent_rr
+all,2400,2370,473,27,98,19,65,39,28,0.9429673972876886,0.9933791629744498
+negative,473,443,432,17,97,0,0,0,0,0.960285132382892,1.0032208588957054
+nonnegative,1927,1927,41,10,1,19,65,39,28,0.9367294404552229,0.9882513661202186

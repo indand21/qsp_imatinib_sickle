@@ -1,0 +1,9 @@
+{
+  "post_lock_exploration": true,
+  "unique_seeds": 2400,
+  "input_values_replayed": 36000,
+  "max_abs_input_error": 0.0,
+  "max_abs_rr_identity_error": 4.440892098500626e-16,
+  "conditional_split_tail_area": 0.02259174835643897,
+  "interpretation": "Descriptive Monte Carlo split only. No change to stopping rule or clinical inference."
+}

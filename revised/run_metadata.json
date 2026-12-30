@@ -1,0 +1,219 @@
+{
+  "calibration": {
+    "lam_ref": 3.2381660316152563,
+    "frailty_shape": 0.690513748237218,
+    "dropout": 0.3673263222440694,
+    "eligible_fraction": 0.45916666666666667,
+    "achieved_q1": 1.0422614452737933,
+    "achieved_median": 3.1511337273622786,
+    "achieved_q3": 6.066108940505118,
+    "target_q1": 1.13,
+    "target_median": 3.58,
+    "target_q3": 6.23,
+    "rhat_ok": true,
+    "ess_ok": true,
+    "prior_predictive": {
+      "q1": [
+        0.0,
+        1.0454283353724119,
+        2.0333384188923205
+      ],
+      "median": [
+        1.9463475798776484,
+        3.092461405877769,
+        4.367169355697933
+      ],
+      "q3": [
+        3.3220025548674883,
+        5.96131772343074,
+        7.585169618803792
+      ]
+    },
+    "posterior_predictive": {
+      "q1": [
+        0.9964846334392723,
+        1.0418948854869223,
+        1.9955870613191407
+      ],
+      "median": [
+        2.832093592652567,
+        3.1044141995844603,
+        4.0614344095234856
+      ],
+      "q3": [
+        4.968405403578333,
+        6.032128214324838,
+        7.165143112674483
+      ]
+    }
+  },
+  "exclusions": {
+    "severe_renal_egfr_lt_45": 54,
+    "severe_anemia_hb_lt_5.8": 28,
+    "inconsistent_high_hb_and_high_retic": 0,
+    "baseline_severe_neutropenia": 0,
+    "baseline_severe_thrombocytopenia": 0,
+    "ineligible_prior_voc": 2764,
+    "physiologically_ineligible_unique": 82,
+    "eligible_not_sampled": 1154,
+    "total_screened": 6000,
+    "retained": 2000
+  },
+  "msh_check": {
+    "design": "Approximate MSH comparison, 15 mg/kg/day starting HU without escalation",
+    "protocol_titration": false,
+    "n_sim": 1500,
+    "weeks": 91,
+    "median_placebo": 5.156985871271585,
+    "observed_placebo": 4.5,
+    "err_placebo_pct": 14.599686028257452,
+    "median_hu": 2.864992150706436,
+    "observed_hu": 2.5,
+    "err_hu_pct": 14.599686028257452,
+    "mean_placebo": 6.300890756063049,
+    "mean_hu": 3.7413289111556596,
+    "rate_ratio_median": 0.5555555555555556,
+    "observed_rr": 0.5555555555555556,
+    "rate_ratio_mean": 0.5937777777777777,
+    "ttf_placebo_mo": 1.379876796714579,
+    "observed_ttf_pbo_mo": 1.5,
+    "ttf_hu_mo": 1.4784394250513346,
+    "observed_ttf_hu_mo": 3.0,
+    "acs_placebo_pct": 47.8,
+    "observed_acs_pbo_pct": 34.7,
+    "acs_hu_pct": 33.33333333333333,
+    "observed_acs_hu_pct": 16.4,
+    "hbf_end_pbo": 5.253283148461293,
+    "hbf_end_hu": 12.657517789165462,
+    "hb_end_pbo": 8.32827179226205,
+    "hb_end_hu": 8.448343942568345,
+    "ordering_pass": true,
+    "placebo_within_25pct": true,
+    "hu_within_25pct": true,
+    "rr_within_25pct": true
+  },
+  "odisha_exploratory": {
+    "label": "EXPLORATORY (uncalibrated local cohort)",
+    "n_simulated": 1280,
+    "hu_dose_mgkg": 10.0,
+    "baseline_hb": 8.176450403808305,
+    "post_hu10_hb": 8.398407523065535,
+    "sethy_hb_change": "8.42 -> 9.78 g/dL",
+    "baseline_mcv": 75.26446428391182,
+    "post_hu10_mcv": 84.2841863428632,
+    "sethy_mcv_change": "76.2 -> 90.8 fL",
+    "baseline_hbf": 14.135820148159343,
+    "post_hu10_hbf": 19.345046153123338,
+    "sethy_hbf_change": "+1.5 to +2.4% (modest)",
+    "untreated_voc_rate": 5.190683881122647,
+    "hu10_voc_rate": 3.4366515787367904,
+    "hu10_zero_voc_pct": 12.109375,
+    "sethy_voc_disappeared_pct": 92.0,
+    "hu10_hematologic_signal_pct": 6.149233569717079,
+    "addon_100bid_rr_combined": 0.9244186046511628,
+    "addon_100bid_excess_signal_pp": 1.019415586982417
+  },
+  "impact_sca": {
+    "registry_id": "NCT03997903",
+    "treated_n": 3,
+    "healthy_controls_n": 4,
+    "completed_n": 1,
+    "observed_vocs": 4,
+    "observed_acs": 1,
+    "observed_hospitalizations": 5,
+    "observed_sae_patients": 2,
+    "observed_anemia_patients": 2,
+    "observed_neutropenia_patients": 1,
+    "observed_paired_band3_evaluable": 0,
+    "model_600mg_26wk_signal_pct": 20.65,
+    "model_600mg_26wk_anc_sig_pct": 12.0,
+    "model_600mg_26wk_hb_drop2_pct": 2.75,
+    "model_600mg_26wk_unbound_umol": 0.08640575010717313,
+    "note": "Follow-up does not support annualization; no zero imputation for missing assays"
+  },
+  "seed_replication": {
+    "replicate_draws": 100,
+    "main_combined_rr_median": 0.947046203562913,
+    "rep_combined_rr_median": 0.9464134171128891,
+    "main_combined_pp_median": 3.41326374782132,
+    "rep_combined_pp_median": 4.31506747335453,
+    "main_p_both": 0.025,
+    "rep_p_both": 0.01
+  },
+  "voi_reversals": {
+    "combined": {
+      "n_draws_meeting_benefit": 18,
+      "n_draws_exceeding_risk": 153,
+      "apparent_potency_K_over_EC50_median_all": 1.8873976714211653,
+      "apparent_potency_K_over_EC50_median_for_benefit": 24.401712094022226,
+      "red_cell_umol_median_for_benefit": 0.4059271957415365,
+      "band3_inhibited_pct_median_for_benefit": 30.99064303096286,
+      "beta_S_median_for_benefit": 0.5000800616844617,
+      "anc_supp_im_median_when_risk_exceeded": 0.8017933808006463,
+      "unbound_umol_median_when_risk_exceeded": 0.04945002834685973
+    },
+    "vascular": {
+      "n_draws_meeting_benefit": 14,
+      "n_draws_exceeding_risk": 153,
+      "apparent_potency_K_over_EC50_median_all": 1.8873976714211653,
+      "apparent_potency_K_over_EC50_median_for_benefit": 24.401712094022226,
+      "red_cell_umol_median_for_benefit": 0.49926884830578433,
+      "band3_inhibited_pct_median_for_benefit": 31.7496734435401,
+      "beta_S_median_for_benefit": 0.48986021402369007,
+      "anc_supp_im_median_when_risk_exceeded": 0.8017933808006463,
+      "unbound_umol_median_when_risk_exceeded": 0.04945002834685973
+    }
+  },
+  "trial_power_inputs": {
+    "ctrl_rate": 4.9257078528781175,
+    "effective_nb_shape": 1.5607789251792423,
+    "dropout": 0.3673263222440694,
+    "replicates": 5000
+  },
+  "patients": 2000,
+  "draws": 400,
+  "requested_draws": 200,
+  "analysis_version": 2,
+  "posterior_propagated": true,
+  "stress_draws": 8,
+  "subgroup_draws": 20,
+  "morris_trajectories": 6,
+  "weeks": 52,
+  "seed": 20261228,
+  "acceptance_passed": 25,
+  "acceptance_total": 27,
+  "runtime_seconds": 1865.1,
+  "derived_slopes": {
+    "anc.slope_hu": 0.013584158744900614,
+    "anc.slope_im": 0.46827488160375835,
+    "plt.slope_hu": 0.010828202375114105,
+    "plt.slope_im": 0.3339392614917545,
+    "ery.slope_hu": 0.04778103063432684,
+    "ery.slope_im": 1.4132476091364579
+  },
+  "provenance_counts": {
+    "assumption": 49,
+    "published": 36,
+    "proposal": 14,
+    "label": 13,
+    "derived": 2,
+    "calibrated": 1
+  },
+  "software_versions": {
+    "python": "3.12.4",
+    "numpy": "2.5.2",
+    "scipy": "1.15.3",
+    "pandas": "2.3.3",
+    "matplotlib": "3.10.8",
+    "arviz": "0.23.4",
+    "SALib": "1.4.8"
+  },
+  "runtime_note": "Main pipeline time after separately computing the seeded MCMC fit. Additional post-hoc diagnostic runs are excluded.",
+  "acceptance_by_status": {
+    "PASS": 25,
+    "NOT EVALUABLE": 1,
+    "FAIL": 1
+  },
+  "reference_check_followup": "complete for numerical and HU direction checks",
+  "post_hoc_paired_draws": 60
+}

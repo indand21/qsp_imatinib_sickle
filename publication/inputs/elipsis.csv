@@ -1,0 +1,2 @@
+source_key,site_table_figure,months,enrolled_scd,completed_scd,enrolled_on_hu,min_age,max_age,voc_events,voc_days,events_direct_pct,events_hospital_pct,events_in_person_pct,events_indirect_pct,events_home_only_pct,days_in_person_pct,diary_completion_pct
+A12,Table 1 and Figure 2,6,37,35,20,13,48,114,346,17.5,18.4,35.9,1.8,62.3,20.5,67

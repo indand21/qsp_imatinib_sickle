@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "Separating pain episodes from care seeking: a QSP model of imatinib and hydroxyurea in sickle cell anemia"
+abstract: >-
+  Code, frozen inputs and results for a quantitative systems pharmacology study of hypothetical
+  add-on imatinib in adults with sickle cell anemia taking hydroxyurea, examining how far a change
+  in medically attended crises can diverge from a change in the underlying rate of painful episodes.
+type: software
+authors:
+  - family-names: Sahoo
+    given-names: Debasish
+    affiliation: "Department of Medical Oncology/Hematology, All India Institute of Medical Sciences, Bhubaneswar, India"
+  - family-names: Chauhan
+    given-names: Divyendu Singh
+    affiliation: "Department of Medical Oncology/Hematology, All India Institute of Medical Sciences, Bhubaneswar, India"
+  - family-names: Anil
+    given-names: Abhishek
+    orcid: "https://orcid.org/0000-0001-7289-2325"
+    affiliation: "Department of Pharmacology, All India Institute of Medical Sciences, Bhubaneswar, India"
+  - family-names: Srinivasan
+    given-names: Anand
+    orcid: "https://orcid.org/0000-0002-0663-0922"
+    affiliation: "Department of Pharmacology, All India Institute of Medical Sciences, Bhubaneswar, India"
+repository-code: "https://github.com/indand21/qsp_imatinib_sickle"
+license: MIT
+date-released: 2026-12-30
+keywords:
+  - sickle cell anemia
+  - hydroxyurea
+  - imatinib
+  - quantitative systems pharmacology
+  - clinical trial endpoints

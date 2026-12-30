@@ -1,0 +1,23 @@
+{
+  "archive": "QSP_publication_package.zip",
+  "sha256": "16b3b86fc955316710f94b0591ee5a49243e0d358f2b8279055b4c7d65bf2448",
+  "source_files_verified": 277,
+  "locked_input_files": 21,
+  "derived_documentation": [
+    "README.md",
+    "SOURCE_ARCHIVE_INFO.json",
+    "implementation/REPORT.md",
+    "publication/MODEL_SUPPLEMENT.md",
+    "publication/MSH_DIAGNOSTIC.md",
+    "publication/MSH_LABORATORY.md",
+    "publication/REPRODUCE.md",
+    "publication/assay/RESOLUTION.md"
+  ],
+  "editorial_link_adjustments": [
+    "publication/MODEL_SUPPLEMENT.md",
+    "publication/MSH_DIAGNOSTIC.md",
+    "publication/MSH_LABORATORY.md",
+    "publication/assay/RESOLUTION.md"
+  ],
+  "note": "Other files were copied without modification from the source archive."
+}

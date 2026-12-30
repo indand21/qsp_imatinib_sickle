@@ -1,0 +1,5 @@
+draw_set,n,median_attended_rr,median_latent_rr,attended_improved_latent_unimproved,attended_target_latent_miss,joint_hits,joint_with_latent_target
+all,2400,0.9429673972876886,0.9933791629744498,473,19,39,28
+negative_beta,473,0.960285132382892,1.0032208588957054,432,0,0,0
+nonnegative_beta,1927,0.9367294404552229,0.9882513661202186,41,19,39,28
+joint_target_met,39,0.6761389264772214,0.7087250846182775,0,11,39,28

@@ -1,0 +1,269 @@
+{
+  "comparison_environment": {
+    "python": "3.12.4",
+    "platform": "Windows",
+    "numpy": "2.3.5",
+    "scipy": "1.15.3",
+    "pandas": "2.3.3"
+  },
+  "original_python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]",
+  "repeated_python": "3.12.4 | packaged by Anaconda, Inc. | (main, Jun 18 2024, 15:03:56) [MSC v.1929 64 bit (AMD64)]",
+  "repeated_platform": "Windows",
+  "same_design": true,
+  "locked_input_files": 21,
+  "policy": "Same missingness, exact text, integers, booleans and keys, absolute float tolerance only",
+  "tolerance": 1e-10,
+  "pairs": 7020,
+  "arm_values": 1221480,
+  "max_abs_arm_error": 2.8421709430404007e-13,
+  "max_abs_error": 2.8421709430404007e-13,
+  "tables": {
+    "primary.csv": {
+      "original_sha256": "f681ddadff0a3314df7892f4858717d7a008e71d1f7e5186e741b4d53bacf142",
+      "repeated_sha256": "4eac6eecb1c99e794e71a5f25d5719ee787503af3df0e81660d17d1cc228ced6",
+      "rows": 4800,
+      "columns": 87,
+      "floating_fields": 71,
+      "exact_fields": 16,
+      "changed_float_fields": [
+        "nadir_anc_median",
+        "nadir_plt_median",
+        "nadir_hb_median",
+        "nadir_retic_median",
+        "hb",
+        "hbf",
+        "mcv",
+        "anc",
+        "plt",
+        "retic",
+        "injury",
+        "deform_obs",
+        "mp_obs",
+        "unbound_full_umol",
+        "red_cell_full_umol",
+        "membrane_effect",
+        "pain_effect",
+        "unbound_umol",
+        "red_cell_umol"
+      ],
+      "changed_float_cells": 8565,
+      "max_abs_error": 1.7053025658242404e-13
+    },
+    "sensitivity.csv": {
+      "original_sha256": "3ba38b2eeef2be6f0ee2783e77303dcc57d876f6d654205a98323aac896b85fd",
+      "repeated_sha256": "5c8e60eb8acc9084dd86984753b2dc1be598644fea5a6f925b71a20b11303fbf",
+      "rows": 9240,
+      "columns": 87,
+      "floating_fields": 71,
+      "exact_fields": 16,
+      "changed_float_fields": [
+        "nadir_anc_median",
+        "nadir_plt_median",
+        "nadir_hb_median",
+        "nadir_retic_median",
+        "hb",
+        "hbf",
+        "mcv",
+        "anc",
+        "plt",
+        "retic",
+        "injury",
+        "deform_obs",
+        "mp_obs",
+        "unbound_full_umol",
+        "red_cell_full_umol",
+        "membrane_effect",
+        "pain_effect",
+        "unbound_umol",
+        "red_cell_umol"
+      ],
+      "changed_float_cells": 16430,
+      "max_abs_error": 2.8421709430404007e-13
+    },
+    "incidence_batch1.csv": {
+      "original_sha256": "880e9d9094474c7418eebfaf1ccf92f46a55c35a1895884810b66ea42d34ef4b",
+      "repeated_sha256": "880e9d9094474c7418eebfaf1ccf92f46a55c35a1895884810b66ea42d34ef4b",
+      "rows": 4000,
+      "columns": 10,
+      "floating_fields": 1,
+      "exact_fields": 9,
+      "changed_float_fields": [],
+      "changed_float_cells": 0,
+      "max_abs_error": 0.0
+    },
+    "incidence_batch2.csv": {
+      "original_sha256": "2441dc1e85b23abde5744f67104caa7d21379f4fba942d4fc914d12f13995580",
+      "repeated_sha256": "2441dc1e85b23abde5744f67104caa7d21379f4fba942d4fc914d12f13995580",
+      "rows": 4000,
+      "columns": 10,
+      "floating_fields": 1,
+      "exact_fields": 9,
+      "changed_float_fields": [],
+      "changed_float_cells": 0,
+      "max_abs_error": 0.0
+    },
+    "batch_diagnostics.csv": {
+      "original_sha256": "681ddd5bc04fed783c9e87a9fdd0a273b4b1395be946b96af78c2f02ae3687fd",
+      "repeated_sha256": "681ddd5bc04fed783c9e87a9fdd0a273b4b1395be946b96af78c2f02ae3687fd",
+      "rows": 19,
+      "columns": 7,
+      "floating_fields": 6,
+      "exact_fields": 1,
+      "changed_float_fields": [],
+      "changed_float_cells": 0,
+      "max_abs_error": 0.0
+    },
+    "event_accounting.csv": {
+      "original_sha256": "9f76ff2c303071d475e2812d3f078e1c95660660a07a3513f089093653810a77",
+      "repeated_sha256": "9f76ff2c303071d475e2812d3f078e1c95660660a07a3513f089093653810a77",
+      "rows": 3,
+      "columns": 16,
+      "floating_fields": 4,
+      "exact_fields": 12,
+      "changed_float_fields": [],
+      "changed_float_cells": 0,
+      "max_abs_error": 0.0
+    },
+    "initial_precision.csv": {
+      "original_sha256": "318638c28447b2e6e6b5f8f701c860bc8929b86632b5f8f1767c4ba6e3078184",
+      "repeated_sha256": "318638c28447b2e6e6b5f8f701c860bc8929b86632b5f8f1767c4ba6e3078184",
+      "rows": 3,
+      "columns": 24,
+      "floating_fields": 16,
+      "exact_fields": 8,
+      "changed_float_fields": [],
+      "changed_float_cells": 0,
+      "max_abs_error": 0.0
+    },
+    "nested_variation.csv": {
+      "original_sha256": "9c0db63abc8d1fef639c460bb83375251abdfdb7266939ab63818dffb0f588e5",
+      "repeated_sha256": "9c0db63abc8d1fef639c460bb83375251abdfdb7266939ab63818dffb0f588e5",
+      "rows": 4,
+      "columns": 11,
+      "floating_fields": 7,
+      "exact_fields": 4,
+      "changed_float_fields": [],
+      "changed_float_cells": 0,
+      "max_abs_error": 0.0
+    },
+    "observation_analysis.csv": {
+      "original_sha256": "6c45c488f9be2e7a8ba83f610770b7cf85d72c5165c57082eb864fed54e42d0f",
+      "repeated_sha256": "6c45c488f9be2e7a8ba83f610770b7cf85d72c5165c57082eb864fed54e42d0f",
+      "rows": 4,
+      "columns": 8,
+      "floating_fields": 2,
+      "exact_fields": 6,
+      "changed_float_fields": [],
+      "changed_float_cells": 0,
+      "max_abs_error": 0.0
+    },
+    "outcome_distribution.csv": {
+      "original_sha256": "614898e967903787a070b049f606b4c35847881f1aee18f84fa5d9622af2918d",
+      "repeated_sha256": "b78d211f2bc5e767cf51858c936cb0c427ce0067a9103809f8a1069650cc3e01",
+      "rows": 22,
+      "columns": 7,
+      "floating_fields": 5,
+      "exact_fields": 2,
+      "changed_float_fields": [
+        "sd"
+      ],
+      "changed_float_cells": 1,
+      "max_abs_error": 2.7755575615628914e-17
+    },
+    "paired_changes.csv": {
+      "original_sha256": "83594722ea6710c736aecd9475190326c272b678a1c5149c5106ca64c1afa6c8",
+      "repeated_sha256": "e250af69360c1f4f2fc30ec39cfd3041e3295a05043a3e53e482b8efccfed02b",
+      "rows": 352,
+      "columns": 11,
+      "floating_fields": 8,
+      "exact_fields": 3,
+      "changed_float_fields": [
+        "median_change",
+        "draw_p025",
+        "draw_p975",
+        "median_mc_low",
+        "median_mc_high",
+        "mean_change",
+        "median_abs_change",
+        "max_abs_change"
+      ],
+      "changed_float_cells": 482,
+      "max_abs_error": 8.526512829121202e-14
+    },
+    "paired_endpoints.csv": {
+      "original_sha256": "43cc03e715cd8df2f1bcb236d70c5a6e5c71f87077f72f18814ac3c0728b0c00",
+      "repeated_sha256": "0d8146773796a77ea9ad884f6769a6768d325a2b17fcf4db7ab7b6191177e220",
+      "rows": 7020,
+      "columns": 30,
+      "floating_fields": 21,
+      "exact_fields": 9,
+      "changed_float_fields": [
+        "membrane_effect",
+        "unbound_umol",
+        "red_cell_umol"
+      ],
+      "changed_float_cells": 2683,
+      "max_abs_error": 2.220446049250313e-16
+    },
+    "precision.csv": {
+      "original_sha256": "318638c28447b2e6e6b5f8f701c860bc8929b86632b5f8f1767c4ba6e3078184",
+      "repeated_sha256": "318638c28447b2e6e6b5f8f701c860bc8929b86632b5f8f1767c4ba6e3078184",
+      "rows": 3,
+      "columns": 24,
+      "floating_fields": 16,
+      "exact_fields": 8,
+      "changed_float_fields": [],
+      "changed_float_cells": 0,
+      "max_abs_error": 0.0
+    },
+    "r_checks.csv": {
+      "original_sha256": "a9e58fd4146817f1b9e6b3378d89d3cf6e8dd9e627cf5d845302284f2a0dbe70",
+      "repeated_sha256": "4c9550bb9a015514058bf4115f142432b70aa8019b25c576ef4baa254ea1afe1",
+      "rows": 433,
+      "columns": 5,
+      "floating_fields": 2,
+      "exact_fields": 3,
+      "changed_float_fields": [
+        "max_abs_error"
+      ],
+      "changed_float_cells": 57,
+      "max_abs_error": 1.77635683940025e-15
+    },
+    "sensitivity_summary.csv": {
+      "original_sha256": "ac1a7e22800c49699950d672e9a9d53513672cb075f54eece5295a7e7ac119ce",
+      "repeated_sha256": "a06403924708ca192f20584843773a828ec8357390a3df5c2f7454c9e2ace18d",
+      "rows": 22,
+      "columns": 49,
+      "floating_fields": 39,
+      "exact_fields": 10,
+      "changed_float_fields": [
+        "membrane_effect_median"
+      ],
+      "changed_float_cells": 1,
+      "max_abs_error": 1.734723475976807e-18
+    },
+    "slope_diagnostic.csv": {
+      "original_sha256": "62184ae40d215a341af75647b94b24b942c8c9e97231b17bf9161c5d6674ab27",
+      "repeated_sha256": "62184ae40d215a341af75647b94b24b942c8c9e97231b17bf9161c5d6674ab27",
+      "rows": 3,
+      "columns": 12,
+      "floating_fields": 2,
+      "exact_fields": 10,
+      "changed_float_fields": [],
+      "changed_float_cells": 0,
+      "max_abs_error": 0.0
+    },
+    "thresholds.csv": {
+      "original_sha256": "5f789e800981b0c7e83240c71f3bf5583eb9fad6c1f126fb667d636baa0fdb7e",
+      "repeated_sha256": "5f789e800981b0c7e83240c71f3bf5583eb9fad6c1f126fb667d636baa0fdb7e",
+      "rows": 9,
+      "columns": 7,
+      "floating_fields": 5,
+      "exact_fields": 2,
+      "changed_float_fields": [],
+      "changed_float_cells": 0,
+      "max_abs_error": 0.0
+    }
+  },
+  "passed": true
+}

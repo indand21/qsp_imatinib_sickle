@@ -1,0 +1,13 @@
+parameter,distribution,lower_or_loc,upper_or_cv,note
+mem.emax,uniform,0.0,1.0,"continuous near-zero to full inhibition, exact zero tested separately"
+mem.ec50,loguniform,0.2,20.0,umol/L intracellular EC50; brackets 5 uM buffer assay
+rbc.K,loguniform,0.5,20.0,"red-cell:unbound-plasma partition, varied independently of fu"
+ev.beta_S,uniform,-0.2,0.8,"assumed log-rate per SD of simulated susceptibility, including harm"
+ev.beta_D_ratio,uniform,0.4,1.2,ratio beta_D / beta_S (decouples injury vs sickling translation)
+anc.supp_im,uniform,0.7,1.0,further steady-state ANC fraction at reference imatinib exposure
+plt.supp_im,uniform,0.8,1.0,further steady-state platelet fraction at reference exposure
+ery.supp_im,uniform,0.85,1.0,direct erythroid flux multiplier at reference exposure with Hb fixed
+marrow.omega,uniform,-0.4,1.0,HU-imatinib marrow interaction: attenuated (-0.4) to potentiated (+1.0)
+im.fu,loguniform,0.025,0.1,unbound plasma fraction (0.5x to 2x of Gleevec 5% label value)
+hu.cl,lognormal,8.42,0.15,"L/h/70kg hybrid HU CL/F, assumed log-scale SD 0.15"
+__im_cl_scale,loguniform,0.5,2.0,multiplier on Widmer oncology imatinib CL for SCA transfer uncertainty
